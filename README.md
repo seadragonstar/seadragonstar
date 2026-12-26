@@ -1,6 +1,6 @@
 # プロジェクト内容
 
-- [https://seadragonstar.github.io](https://seadragonstar.github.io)でアクセスできます。
+- [https://seadragonstar.github.io/seadragonstar/](https://seadragonstar.github.io/seadragonstar/)でアクセスできます。
 - 個人で勧めたい関東地方の観光スポット！
 - Astroを勉強するために開発しました。
 
