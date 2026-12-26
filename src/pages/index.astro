@@ -1,0 +1,80 @@
+---
+import 'bootstrap/dist/css/bootstrap.min.css';
+import places from '../../data.json';
+import PlaceCard from '../components/PlaceCard.astro';
+import { defaultLang, languages, t } from '../i18n';
+---
+
+<!doctype html>
+<html lang={defaultLang} data-bs-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="ui.siteTitle">{t('ui.siteTitle')}</title>
+    <meta name="description" content={t('ui.siteDescription')} data-i18n-content="ui.siteDescription" />
+    <link rel="icon" href="data:," />
+    <script is:inline>
+      // 保存済みのダークモードで画面が一瞬白くならないよう、最初の描画前に実行する。
+      try {
+        if (localStorage.getItem('mode') === 'dark') {
+          document.documentElement.dataset.bsTheme = 'dark';
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <nav class="navbar sticky-top bg-body border-bottom">
+      <div class="container">
+        <div class="row g-2 w-100 mx-0 justify-content-between">
+          <div class="col-12 col-md-4">
+            <input
+              id="search"
+              type="search"
+              class="form-control"
+              autocomplete="off"
+              placeholder={t('ui.search')}
+              aria-label={t('ui.search')}
+              data-i18n-placeholder="ui.search"
+              data-i18n-aria-label="ui.search"
+            />
+          </div>
+          <div class="col-12 col-md-auto d-flex gap-2">
+            <select
+              id="mode"
+              class="form-select"
+              autocomplete="off"
+              aria-label={t('ui.mode')}
+              data-i18n-aria-label="ui.mode"
+            >
+              <option value="light" data-i18n="ui.light">{t('ui.light')}</option>
+              <option value="dark" data-i18n="ui.dark">{t('ui.dark')}</option>
+            </select>
+            <select
+              id="language"
+              class="form-select"
+              autocomplete="off"
+              aria-label={t('ui.language')}
+              data-i18n-aria-label="ui.language"
+            >
+              {Object.entries(languages).map(([code, name]) => <option value={code} lang={code}>{name}</option>)}
+            </select>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container py-4">
+      <h1 class="h3 mb-4" data-i18n="ui.siteTitle">{t('ui.siteTitle')}</h1>
+      <div class="row g-4">
+        {places.map((place) => <PlaceCard {...place} />)}
+      </div>
+      <div role="status">
+        <p id="no-results" class="text-body-secondary" data-i18n="ui.noResults" hidden>{t('ui.noResults')}</p>
+      </div>
+    </main>
+
+    <script>
+      import '../client';
+    </script>
+  </body>
+</html>

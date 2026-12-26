@@ -1,0 +1,72 @@
+{
+  "ja": {
+    "ui": {
+      "siteTitle": "関東のおすすめ観光スポット",
+      "siteDescription": "関東のお気に入り観光スポットを紹介します。",
+      "search": "観光スポット検索",
+      "noResults": "該当する観光スポットが見つかりませんでした。",
+      "visit": "詳しく見る",
+      "mode": "表示モード",
+      "light": "ライト",
+      "dark": "ダーク",
+      "language": "言語"
+    },
+    "title": {
+      "sensoji": "浅草寺",
+      "sekaido": "世界堂 新宿本店",
+      "cup-noodle-museum": "カップヌードルミュージアム 横浜",
+      "pokemon-center": "ポケモンセンター",
+      "odaiba": "お台場",
+      "tokyo-tower": "東京タワー",
+      "reissue-cafe": "Reissueカフェ",
+      "bankara-ramen": "ばんからラーメン",
+      "shiba-cafe": "豆柴カフェ"
+    },
+    "description": {
+      "sensoji": "大きな赤い提灯の雷門で知られる、浅草の歴史あるお寺。仲見世通りの食べ歩きやお土産探しも楽しめます。",
+      "sekaido": "新宿にある画材・文具の専門店。色とりどりのマーカーや絵の具がずらりと並び、見ているだけでもわくわくします。",
+      "cup-noodle-museum": "カップヌードルの歴史を楽しく学べる体験型ミュージアム。スープと具材を選んで、自分だけのカップヌードルを作れます。",
+      "pokemon-center": "ポケモングッズなら何でもそろう公式ショップ。池袋、東京スカイツリータウン、東京駅などにお店があります。",
+      "odaiba": "見どころいっぱいの人工島。日本科学未来館やレインボーブリッジなどがあり、一日かけてゆっくり回りたいエリアです。",
+      "tokyo-tower": "東京の中心に立つ、高さ333mのタワー。展望台からは東京の街を一望できます。",
+      "reissue-cafe": "原宿にあるラテアートカフェ「リシュー」。好きなキャラクターをリクエストして、2Dや3Dのラテアートにしてもらえます。",
+      "bankara-ramen": "お気に入りのラーメン屋さんのひとつ。特につけ麺が絶品です。",
+      "shiba-cafe": "浅草にある豆柴カフェ。かわいい豆柴たちに囲まれて、のんびり癒やされます。"
+    }
+  },
+  "en": {
+    "ui": {
+      "siteTitle": "My Favorite Spots in Kanto",
+      "siteDescription": "My personal favorite places to visit in the Kanto region of Japan.",
+      "search": "Search places",
+      "noResults": "No matching places found.",
+      "visit": "Learn more",
+      "mode": "Display mode",
+      "light": "Light",
+      "dark": "Dark",
+      "language": "Language"
+    },
+    "title": {
+      "sensoji": "Senso-ji Temple",
+      "sekaido": "Sekaido Shinjuku",
+      "cup-noodle-museum": "Cup Noodles Museum Yokohama",
+      "pokemon-center": "Pokemon Center",
+      "odaiba": "Odaiba",
+      "tokyo-tower": "Tokyo Tower",
+      "reissue-cafe": "Reissue Cafe",
+      "bankara-ramen": "Bankara Ramen",
+      "shiba-cafe": "Mame Shiba Inu Cafe"
+    },
+    "description": {
+      "sensoji": "A historic temple in Asakusa, famous for the giant red lantern at Kaminarimon Gate. Try the snacks and souvenir shops along Nakamise Street.",
+      "sekaido": "An art and stationery store in Shinjuku. With rows of markers and paints in every color, it's fun just to browse.",
+      "cup-noodle-museum": "A hands-on museum about the history of Cup Noodles. Choose your own soup and toppings to make a one-of-a-kind cup.",
+      "pokemon-center": "Your one-stop shop for anything and everything Pokemon. There are stores in Ikebukuro, Tokyo Skytree Town, Tokyo Station, and more.",
+      "odaiba": "A man-made island with plenty of eye-catching scenery. With sights like Miraikan and the Rainbow Bridge, you could easily spend a whole day here.",
+      "tokyo-tower": "Standing 333 m (1,093 ft) tall in the heart of Tokyo, this tower offers panoramic views of the city.",
+      "reissue-cafe": "A latte art cafe in Harajuku. Request your favorite character and they'll make it for you in 2D or 3D.",
+      "bankara-ramen": "One of my favorite ramen places. The tsukemen (dipping noodles) here is amazing.",
+      "shiba-cafe": "A cafe in Asakusa where you can sit back and relax with mame shiba, a smaller type of Shiba Inu."
+    }
+  }
+}

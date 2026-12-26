@@ -1,0 +1,60 @@
+---
+import { Image } from 'astro:assets';
+import { languages, t, type Lang } from '../i18n';
+import { getImage } from '../images';
+
+interface Props {
+  id: string;
+  icon: string;
+  link: string;
+}
+
+const { id, icon, link } = Astro.props;
+const title = `title.${id}`;
+const description = `description.${id}`;
+
+// 表示中の言語に関係なく検索できるよう、全言語のテキストをまとめる。
+// 翻訳が欠けている場合は、ここでビルドが失敗する。
+const searchText = (Object.keys(languages) as Lang[])
+  .flatMap((lang) => [t(title, lang), t(description, lang)])
+  .concat(id)
+  .join(' ')
+  .normalize('NFKC')
+  .toLowerCase();
+---
+
+<div class="col-12 col-md-4" data-search={searchText}>
+  <div class="card h-100">
+    <Image
+      src={getImage(id)}
+      alt=""
+      class="card-img-top"
+      widths={[400, 700, 1000]}
+      sizes="(min-width: 768px) 33vw, 100vw"
+    />
+    <div class="card-body d-flex flex-column">
+      <h2 id={`${id}-title`} class="card-title h5">
+        <span aria-hidden="true">{icon}</span>
+        &nbsp;
+        <span data-i18n={title}>{t(title)}</span>
+      </h2>
+      <p class="card-text" data-i18n={description}>{t(description)}</p>
+      <a
+        class="mt-auto align-self-start"
+        href={link}
+        target="_blank"
+        rel="noopener"
+        aria-describedby={`${id}-title`}
+        data-i18n="ui.visit">{t('ui.visit')}</a
+      >
+    </div>
+  </div>
+</div>
+
+<style>
+  .card-img-top {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+</style>

@@ -1,0 +1,25 @@
+{
+  "name": "kanto-favorites",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "test": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "astro": "^7.5.3",
+    "bootstrap": "^5.3.9"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "typescript": "^6.0.3"
+  }
+}

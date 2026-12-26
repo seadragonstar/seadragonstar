@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sensoji",
+    "icon": "⛩",
+    "link": "https://www.senso-ji.jp/"
+  },
+  {
+    "id": "sekaido",
+    "icon":  "\uD83C\uDFA8",
+    "link": "https://www.sekaido.co.jp/store/77/"
+  },
+  {
+    "id": "pokemon-center",
+    "icon":  "\uD83C\uDFAE",
+    "link": "https://shop.pokemon.co.jp/ja/"
+  },
+  {
+    "id": "cup-noodle-museum",
+    "icon":  "\uD83E\uDD61",
+    "link": "https://www.cupnoodles-museum.jp/ja/yokohama/"
+  },
+  {
+    "id": "odaiba",
+    "icon":  "\uD83C\uDF09",
+    "link": "https://www.tokyo-odaiba.net/"
+  },
+  {
+    "id": "tokyo-tower",
+    "icon":  "\uD83D\uDDFC",
+    "link": "https://www.tokyotower.co.jp/"
+  },
+  {
+    "id": "reissue-cafe",
+    "icon":  "☕",
+    "link": "https://www.reissue.co.jp/"
+  },
+  {
+    "id": "bankara-ramen",
+    "icon":  "\uD83C\uDF5C",
+    "link": "https://hanaken.co.jp/ramen-bankara/"
+  },
+  {
+    "id": "shiba-cafe",
+    "icon":  "\uD83D\uDC15",
+    "link": "https://owls-cats-forest.com/free/mameshiba-asakusa"
+  }
+]
